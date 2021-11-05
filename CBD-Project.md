@@ -1,6 +1,7 @@
 Volante technologies Product:-
 
 Inward:- Payments that are coming to volpay for processing. 
+
 Outward:- Payments that are going out from volpay
 
 Payments can be uploaded through file upload from UI, file upload on Queue, API Request etc. 
